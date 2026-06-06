@@ -1,0 +1,34 @@
+[
+    {
+        "name": "VIPUL KUMAR",
+        "age": 20,
+        "email": "vipultanwar674@gmail.com",
+        "pin": "1456",
+        "accountNo": 834969211629,
+        "balance": 0
+    },
+    {
+        "name": "Vipul  Singh",
+        "age": 20,
+        "email": "vipultanwar674@gmail.com",
+        "pin": "1456",
+        "accountNo": 165516813050,
+        "balance": 0
+    },
+    {
+        "name": "vipul kumar",
+        "age": 21,
+        "email": "xyz@gmail.com",
+        "pin": "1456",
+        "accountNo": 900876560087,
+        "balance": 0
+    },
+    {
+        "name": "Vipul Kumar",
+        "age": 21,
+        "email": "vipultanwar674@gmail.com",
+        "pin": "1456",
+        "accountNo": 942401219900,
+        "balance": 0
+    }
+]
